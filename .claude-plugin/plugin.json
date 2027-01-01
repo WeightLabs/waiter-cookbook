@@ -1,0 +1,23 @@
+{
+  "name": "waiter-cookbook",
+  "version": "0.1.0",
+  "description": "Waiter Core MCP server integration and weight-space inspection, localization, editing, and verification skill.",
+  "author": {
+    "name": "WeightLabs",
+    "url": "https://weightlabs.ai/waiter"
+  },
+  "repository": "https://github.com/WeightLabs/waiter-cookbook",
+  "license": "Apache-2.0",
+  "skills": [
+    "./skills/waiter"
+  ],
+  "mcpServers": {
+    "waiter": {
+      "command": "waiter-mcp",
+      "args": [
+        "--profile",
+        "core"
+      ]
+    }
+  }
+}
