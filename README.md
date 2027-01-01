@@ -6,7 +6,7 @@ Waiter lets you shape and understand the internals of open-weight models without
 
 - **Docs & Tutorials:** [weightlabs.ai/waiter/docs](https://weightlabs.ai/waiter/docs)
 - **Console & API Keys:** [waiter.weightlabs.ai](https://waiter.weightlabs.ai)
-- **MCP Server:** `waiter-mcp` (21 atomic Core primitives by default)
+- **MCP Server:** `waiter-mcp` (23 atomic Core primitives by default)
 
 ## Setup
 
@@ -60,7 +60,7 @@ waiter login
 waiter mcp install project
 ```
 
-By default, `waiter-mcp` exposes the 21 atomic Core primitives and 3 workflow playbooks (`inspect_and_edit`, `causal_localize`, and `diff_and_compress`).
+By default, `waiter-mcp` exposes the 23 atomic Core primitives and 3 workflow playbooks (`inspect_and_edit`, `causal_localize`, and `diff_and_compress`).
 
 ## Development & Tests
 

@@ -5,10 +5,10 @@ description: Inspect, localize, branch, edit, verify, and export open-weight mod
 
 # Waiter Core Workflow
 
-Waiter lets you shape and understand the internals of open-weight models without training. Prefer `waiter-mcp` (21 atomic Core primitives) when available, or use `waiter ... --json` in the shell.
+Waiter lets you shape and understand the internals of open-weight models without training. Prefer `waiter-mcp` (23 atomic Core primitives) when available, or use `waiter ... --json` in the shell.
 
 ## 1. Inspect Before Editing
-- Inventory models and parameter tensors: `waiter_list_models`, `waiter_list_tensors`
+- Inventory, import, or upload models and list tensors: `waiter_list_models`, `waiter_add_hf_model`, `waiter_upload_custom_model`, `waiter_list_tensors`
 - Read weight spectra and cached covariance without prompts: `waiter_tensor_svd`, `waiter_layer_gram`, `waiter_project_vocab`
 - Localize behaviors causally before modifying weights: `waiter_trace`, `waiter_causal_scan`, `waiter_intervene`, `waiter_grad_probe`
 
