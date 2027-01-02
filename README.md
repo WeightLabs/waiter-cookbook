@@ -2,7 +2,7 @@
 
 Tutorials, runnable weight-space recipes, and coding-agent skills built on top of the [Waiter](https://weightlabs.ai/waiter) Core API.
 
-Waiter lets you shape and understand the internals of open-weight models without training: read spectra and activations, isolate circuits, open zero-copy branches, apply closed-form weight edits, verify KL drift, and export portable `.safetensors` deltas.
+Waiter lets you shape and interpret the internals of open-weight models without training: read spectra and activations, isolate circuits, open zero-copy branches, apply closed-form weight edits, verify KL drift, and export portable `.safetensors` deltas.
 
 - **Docs & Tutorials:** [weightlabs.ai/waiter/docs](https://weightlabs.ai/waiter/docs)
 - **Console & API Keys:** [waiter.weightlabs.ai](https://waiter.weightlabs.ai)
